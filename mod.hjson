@@ -1,0 +1,9 @@
+name: belt-swap
+displayName: Belt Swap
+author: bandit
+description: Hold a key + click a belt to replace the entire belt chain with the belt you currently have selected. Client-side, works on vanilla servers.
+version: 0.1
+minGameVersion: 157
+java: true
+main: bandit.beltswap.BeltSwapMod
+hidden: false
